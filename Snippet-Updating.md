@@ -10,21 +10,19 @@ To run the command:
 Example:
 Python script in component Comp.vcm:
 
-`import sys
-# PythonSnippet Start WarningSnippet
-# this will be removed
-# PythonSnippet Stop`
+    import sys
+    # PythonSnippet Start WarningSnippet
+    # this will be removed
+    # PythonSnippet Stop`
 
 The text file named "Warning.txt" looks like this:
-`# this is inserted`
-
- 
+    # this is inserted`
 
 Command line:
 `java -jar vcm-console.jar snippet -s WarningSnippet=c:\temp\Warning.txt Comp.vcm`
 
 The python script will look like this after the command:
-> import sys
-> # PythonSnippet Start WarningSnippet
-> # this is inserted
-> # PythonSnippet Stop
+    import sys
+    # PythonSnippet Start WarningSnippet
+    # this is inserted
+    # PythonSnippet Stop
