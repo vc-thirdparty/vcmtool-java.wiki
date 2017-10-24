@@ -16,6 +16,7 @@ Python script in component Comp.vcm:
     # PythonSnippet Stop`
 
 The text file named "Warning.txt" looks like this:
+
     # this is inserted`
 
 Command line:
