@@ -22,6 +22,7 @@ Command line:
 `java -jar vcm-console.jar snippet -s WarningSnippet=c:\temp\Warning.txt Comp.vcm`
 
 The python script will look like this after the command:
+
     import sys
     # PythonSnippet Start WarningSnippet
     # this is inserted
