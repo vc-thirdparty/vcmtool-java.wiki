@@ -15,4 +15,4 @@ Generic command options:
 * _--include-layouts_ - **include layout VCM files. Default: false**
 * _-i, --inputPath_ - **component path.Default: Working directory**
 * _--skip-revision-update_ - **skip revision and last modified updating (true = revision and last modified will not be updated). Default: false**
-* _-R_ - ** recursive. Default: false**
+* _-R_ - **recursive. Default: false**
