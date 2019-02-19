@@ -9,7 +9,7 @@ Grep works with the following keywords:
 * *$note[NOTE_NAME]* Value of a named Note
 * *$file* File path
 
-As Grep is using Velocity it is possible to have logic within the grep command
+As Grep is using Velocity it is possible to have logic within the grep command. See the [documentation for velocity](http://velocity.apache.org/engine/1.7/user-guide.html#directives) for more details.
 
 ## Samples
 
